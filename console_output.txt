@@ -1,0 +1,221 @@
+
+===== PART 1: PYTHON CORE =====
+T001  Asha Kumar    first name: Asha    initials: AK  short: Asha 
+T002  Ravi Selvam   first name: Ravi    initials: RS  short: Ravi 
+T003  Meena Raj     first name: Meena   initials: MR  short: Meena
+T004  John Peter    first name: John    initials: JP  short: John 
+T005  Divya Mohan   first name: Divya   initials: DM  short: Divya
+Average above 75 : ['T001', 'T004']
+Unique departments: ['CS', 'Commerce', 'ECE', 'IT']
+Totals by ID      : {'T001': 416, 'T002': 290, 'T003': 210, 'T004': 451, 'T005': 348}
+
+===== PART 2: FUNCTIONS AND OOP =====
+Default argument : D
+Keyword arguments: F
+*args average    : 80.0
+map()            : [83.2, 58.0, 42.0, 90.2, 69.6]
+filter() passed  : ['T001', 'T002', 'T004', 'T005']
+Asha Kumar    83.2  Passed
+Ravi Selvam   58.0  Passed
+Meena Raj     42.0  Needs improvement
+John Peter    90.2  Outstanding performer
+Divya Mohan   69.6  Passed
+
+===== PART 3: LOADING FILES =====
+Loaded student_performance.csv: 510 rows
+Finished trying to read student_performance.csv
+Loaded department_info.csv: 5 rows
+Finished trying to read department_info.csv
+
+===== PART 5/6: FIRST LOOK AT RAW DATA =====
+  Student_ID             Name  Gender Department Section  Attendance_Pct  Study_Hours_Per_Week Internet_Access Parental_Education Extracurricular  Math  Python  Statistics  DBMS  English   Exam_Date
+0      S1017    Divya Murugan  Female         CS       C            61.1                  24.5             Yes       Postgraduate          Sports  70.0    63.0        75.0  75.0     79.0  12-11-2025
+1      S1081     Meena Nathan  Female        ECE       B            89.7                  12.7             Yes           Graduate          Sports  63.0    55.0        52.0  54.0     75.0  07-11-2025
+2      S1186     Rahul Selvam    Male         CS       B            72.2                  14.3              No            Primary             NaN  66.0    72.0        48.0  58.0     81.0  10-11-2025
+3      S1328    Suresh Pillai    Male         IT       C           100.0                   6.0             Yes            Primary             NaN  67.0    44.0        43.0  55.0     63.0  06-11-2025
+4      S1420  Janani Krishnan  Female         CS       B            77.2                   5.9              No        High School          Sports  53.0    39.0        42.0  43.0     43.0  05-11-2025
+    Student_ID           Name  Gender Department Section  Attendance_Pct  Study_Hours_Per_Week Internet_Access Parental_Education Extracurricular  Math  Python  Statistics  DBMS  English   Exam_Date
+505      S1441  Deepa Murugan  Female         IT       C            74.3                  11.2             Yes            Primary          Sports  50.0    65.0        70.0  47.0     58.0  11-11-2025
+506      S1132     Deepa Iyer  Female        ECE       C            85.3                   7.0              No           Graduate     Coding Club  42.0    56.0        38.0  44.0     70.0  09-11-2025
+507      S1250    Gokul Raman    Male         CS       C            74.9                  13.2             Yes           Graduate           Music  62.0    58.0        53.0  63.0     49.0  06-11-2025
+508      S1153   Keerthi Devi  Female         CS       C            89.8                  13.8              No        High School           Music  49.0    75.0        70.0  73.0     67.0  14-11-2025
+509      S1363     Rahul Iyer    Male        ECE       C            93.6                  20.1             Yes        High School          Sports  70.0    81.0        75.0  76.0     83.0  06-11-2025
+<class 'pandas.DataFrame'>
+RangeIndex: 510 entries, 0 to 509
+Data columns (total 16 columns):
+ #   Column                Non-Null Count  Dtype  
+---  ------                --------------  -----  
+ 0   Student_ID            510 non-null    str    
+ 1   Name                  510 non-null    str    
+ 2   Gender                502 non-null    str    
+ 3   Department            510 non-null    str    
+ 4   Section               510 non-null    str    
+ 5   Attendance_Pct        490 non-null    float64
+ 6   Study_Hours_Per_Week  495 non-null    float64
+ 7   Internet_Access       510 non-null    str    
+ 8   Parental_Education    492 non-null    str    
+ 9   Extracurricular       328 non-null    str    
+ 10  Math                  495 non-null    float64
+ 11  Python                498 non-null    float64
+ 12  Statistics            510 non-null    float64
+ 13  DBMS                  510 non-null    float64
+ 14  English               500 non-null    float64
+ 15  Exam_Date             510 non-null    str    
+dtypes: float64(7), str(9)
+memory usage: 63.9 KB
+       Attendance_Pct  Study_Hours_Per_Week    Math  Python  Statistics    DBMS  English
+count          490.00                495.00  495.00  498.00      510.00  510.00   500.00
+mean            79.34                 13.66   57.25   62.73       55.39   60.88    64.15
+std             10.75                  8.38   12.94   12.54       14.22   12.61    12.24
+min             46.40                 -4.00   12.00   32.00        0.00   22.00    31.00
+25%             72.30                  9.50   48.00   54.00       47.00   52.00    56.00
+50%             80.10                 13.20   57.00   63.00       55.00   61.00    63.00
+75%             86.57                 16.70   66.00   71.00       64.75   69.00    73.00
+max            100.00                 90.00   96.00   94.00      100.00   94.00   100.00
+
+Shape: (510, 16)
+
+Data types:
+Student_ID                  str
+Name                        str
+Gender                      str
+Department                  str
+Section                     str
+Attendance_Pct          float64
+Study_Hours_Per_Week    float64
+Internet_Access             str
+Parental_Education          str
+Extracurricular             str
+Math                    float64
+Python                  float64
+Statistics              float64
+DBMS                    float64
+English                 float64
+Exam_Date                   str
+dtype: object
+
+Unique counts:
+Student_ID              500
+Name                    234
+Gender                    4
+Department                5
+Section                   3
+Attendance_Pct          258
+Study_Hours_Per_Week    183
+Internet_Access           2
+Parental_Education        4
+Extracurricular           4
+Math                     65
+Python                   61
+Statistics               70
+DBMS                     65
+English                  64
+Exam_Date                12
+dtype: int64
+
+Duplicate rows: 10
+
+Missing values BEFORE cleaning:
+Student_ID                0
+Name                      0
+Gender                    8
+Department                0
+Section                   0
+Attendance_Pct           20
+Study_Hours_Per_Week     15
+Internet_Access           0
+Parental_Education       18
+Extracurricular         182
+Math                     15
+Python                   12
+Statistics                0
+DBMS                      0
+English                  10
+Exam_Date                 0
+dtype: int64
+
+Statistics outliers capped: 7 (limits 20.0 to 92.0)
+
+Missing values AFTER cleaning: 0
+
+===== PART 4: NUMPY =====
+Shape: (500, 5) | Dimensions: 2
+Reshaped to 1D: (2500,)
+First two students as 1 x 10: [[70. 63. 75. 75. 79. 63. 55. 52. 54. 75.]]
+Mean per subject (axis=0): [57.36 62.78 55.54 61.05 64.24]
+Mean per student (axis=1, first 5): [72.4 59.8 65.  54.4 44. ]
+Max per subject (axis=0): [ 96.  94.  92.  94. 100.]
+Max per student (axis=1, first 5): [79. 75. 81. 67. 53.]
+Min per subject (axis=0): [12. 32. 20. 22. 31.]
+Min per student (axis=1, first 5): [63. 52. 48. 43. 39.]
+Before grace: [70. 63. 75. 75. 79.] 
+After grace : [75. 68. 80. 80. 84.]
+
+===== PART 5: PANDAS ANALYSIS =====
+Top 10 students:
+Student_ID             Name Department  Total Grade
+     S1368 Praveen Krishnan Mechanical  434.0    A+
+     S1490   Meena Krishnan         CS  429.0    A+
+     S1157    Manoj Murugan         IT  412.0     A
+     S1297  Sowmya Krishnan         CS  406.0     A
+     S1049     Lakshmi Devi        ECE  405.0     A
+     S1204    Swetha Selvam         CS  400.0     A
+     S1298     Suresh Kumar Mechanical  398.0     A
+     S1310       Manoj Babu        ECE  398.0     A
+     S1238   Karthik Selvam         CS  394.0     A
+     S1075   Deepa Sundaram Mechanical  394.0     A
+
+Average marks by Department:
+            count   mean   max   min
+Department                          
+CS            159  59.47  85.8  38.2
+Commerce       49  59.19  78.2  40.4
+ECE            94  61.65  81.0  34.0
+IT            119  59.37  82.4  35.6
+Mechanical     79  61.78  86.8  33.2
+
+Average marks by Section:
+         count   mean   max   min
+Section                          
+A          156  60.31  86.8  38.2
+B          173  59.64  85.8  33.2
+C          171  60.65  81.2  41.2
+
+Average marks by Gender:
+         count   mean   max   min
+Gender                           
+Female     239  59.62  85.8  33.2
+Male       253  60.85  86.8  34.0
+Unknown      8  56.50  73.8  43.6
+
+Merged with department info:
+           Name Department        HOD Block
+  Divya Murugan         CS Dr. Ramesh     A
+   Meena Nathan        ECE Dr. Suresh     B
+   Rahul Selvam         CS Dr. Ramesh     A
+  Suresh Pillai         IT Dr. Anitha     A
+Janani Krishnan         CS Dr. Ramesh     A
+
+===== PART 6: STATISTICS =====
+Correlation:
+                      Study_Hours_Per_Week  Attendance_Pct  Average
+Study_Hours_Per_Week                 1.000           0.067    0.809
+Attendance_Pct                       0.067           1.000    0.425
+Average                              0.809           0.425    1.000
+
+Covariance:
+                      Study_Hours_Per_Week  Attendance_Pct  Average
+Study_Hours_Per_Week                24.971           3.524   39.339
+Attendance_Pct                       3.524         110.175   43.398
+Average                             39.339          43.398   94.791
+
+Study_Hours_Per_Week: mean=13.08, median=13.20, mode=13.20, variance=24.97, std=5.00
+  percentiles 25/50/75/90: [9.7, 13.2, 16.42, 19.41]
+
+Attendance_Pct: mean=79.39, median=80.10, mode=80.10, variance=110.17, std=10.50
+  percentiles 25/50/75/90: [72.65, 80.1, 86.22, 92.81]
+
+Average: mean=60.19, median=59.80, mode=59.80, variance=94.79, std=9.74
+  percentiles 25/50/75/90: [53.55, 59.8, 67.4, 73.0]
+Saved cleaned_students.csv and summary.json
+Saved dashboard, box plots and report in the outputs folder

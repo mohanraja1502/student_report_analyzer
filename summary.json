@@ -1,0 +1,32 @@
+{
+    "total_students": 500,
+    "overall_average": 60.19,
+    "pass_count": 387,
+    "fail_count": 113,
+    "at_risk_count": 49,
+    "best_department": "Mechanical",
+    "weakest_subject": "Statistics",
+    "department_averages": {
+        "CS": 59.47,
+        "Commerce": 59.19,
+        "ECE": 61.65,
+        "IT": 59.37,
+        "Mechanical": 61.78
+    },
+    "subject_averages": {
+        "Math": 57.36,
+        "Python": 62.78,
+        "Statistics": 55.54,
+        "DBMS": 61.05,
+        "English": 64.24
+    },
+    "grade_counts": {
+        "B": 217,
+        "C": 174,
+        "D": 69,
+        "A": 30,
+        "F": 8,
+        "A+": 2
+    },
+    "top_student": "S1368"
+}
